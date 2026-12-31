@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 317504,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-bellingen\\dist\\showground-bellingen.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-bellingen/dist/showground-bellingen.10d",
     "sha256": "f897d1b840e8b97665037075b2eb65858ea9c12c3a4278490ac818b729cf37db"
   },
   "textures": {
