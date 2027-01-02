@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 976640,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-bellingen\\dist\\showground-bellingen.10d",
+    "path": "showground-bellingen/dist/showground-bellingen.10d",
     "sha256": "4c84c217511d2de949d76cfcd4d4bbf616167e674da8a761e60fc1cb53713993"
   },
   "textures": {
     "asset_key": "outputs/showground-bellingen.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-bellingen\\dist\\showground-bellingen.hmc",
+    "hmc_path": "showground-bellingen/dist/showground-bellingen.hmc",
     "hmc_sha256": "b0170b9fa4621e3c527de46698d426ad4231b7cb6de603034bdefd61fb36e0ac",
     "requested": 0,
     "resident": 0
